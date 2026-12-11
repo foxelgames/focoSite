@@ -34,7 +34,7 @@ button{
 }
 
 .page {
-    max-width:800px;
+    max-width:700px;
     margin-left:auto;
     margin-right:auto;
     /* margin-top:-20px; */
@@ -47,10 +47,10 @@ button{
 }
 
 .Toplogo {
-  max-width: 60%;
+  max-width: 250px;
   height: auto;    
-  padding:2px;
-    
+  padding:5px;
+    flex-grow:2;
 }
 
 .topLinks {
@@ -61,6 +61,7 @@ button{
     margin-bottom:auto;   
     margin:auto;
     display:flex;
+    flex-grow:4;
 }
 
 .sideBySide {
@@ -71,7 +72,7 @@ button{
 
 
 .sideBySideText {
-flex:50;
+flex:20;
     width:fit-content;
         font-size:25px;
         
@@ -84,13 +85,14 @@ flex:50;
 }
 
 .sideImg {
+
     height:auto;
-    max-width:400px;
-    object-fit: cover;
+    width:400px;
+    flex-grow:2;
+    object-fit:contain;
 }
 #mainLogo {
     font-size:40px;
-    margin-right:30%
 }
 
 #backgroundImage {
